@@ -1,0 +1,25 @@
+# IT-Service Christian Ditz
+
+> IT-Freelancer für mittelständische Unternehmen (ausschließlich B2B). Konzeption, Migration und Betrieb moderner IT-Infrastruktur: Rechenzentrum, Virtualisierung, Microsoft 365 & Entra ID hybrid, Intune, Monitoring sowie Backup & Recovery. Sitz in Schwarzenbruck in der Metropolregion Nürnberg – Projekte vor Ort in der Region und bundesweit remote.
+
+## Leistungen
+
+- Infrastruktur & Zielarchitektur: Rechenzentrumsinfrastrukturen, Hybrid-Umgebungen, Active Directory, Entra ID, Exchange-Hybrid
+- Virtualisierung & Plattformbetrieb: VMware vSphere, XenServer, Hyper-V, Terminalserver, Citrix Virtual Apps and Desktops
+- Betriebssicherheit: Firewall & Remote Access, AntiVirus/EDR, Monitoring (PRTG, ControlUp), Backup & Recovery nach SLAs (RPO/RTO)
+- Device Management & Microsoft Hybrid Workplace: Microsoft Intune, Zero Trust, Compliance-Richtlinien
+- Projektbegleitung & Betrieb: Analyse und Sizing, Architektur, Rollout, Übergabe an 1st/2nd Level, Begleitung im Betrieb
+
+## Zielgruppe
+
+Mittelständische Unternehmen, u. a. aus Steuerberatung, Beratung und Kommunikation, Zahlungsdienstleistung und Versicherung. Keine Privatkunden.
+
+## Profil
+
+- Fachinformatiker Systemintegration (IHK), über 15 Jahre IT-Berufserfahrung, über 8 Jahre als selbständiger IT-Dienstleister
+- Arbeitssprachen: Deutsch und Englisch
+
+## Links
+
+- [Website](https://its-ditz.de/): Leistungen, ausgewählte Projekte, FAQ und Kontakt
+- [LinkedIn](https://www.linkedin.com/in/christianditz)

@@ -264,3 +264,11 @@ h3 { font-size: clamp(1.2rem, 1.02rem + .35vw, 1.42rem); }
 .legal-list { padding: 0; list-style: none; }
 .legal-list li { position: relative; padding-left: 1.1rem; }
 .legal-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: 6px; height: 6px; border-radius: 50%; background: var(--color-primary); }
+
+/* FAQ + Standorthinweis (v1.2) */
+.about-card > p:first-child { margin-top: 0; }
+.faq-list { display: grid; grid-template-columns: minmax(0,1fr); gap: var(--space-4); margin-top: var(--space-4); }
+.faq-item { padding: var(--space-5); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
+.faq-item h3 { font-size: var(--text-lg, 1.15rem); }
+.section-block .faq-item p { margin: var(--space-2) 0 0; max-width: 70ch; }
+.section-block .contact-box p.contact-location { margin-top: var(--space-4); font-size: var(--text-sm); color: var(--color-text-faint, var(--color-text-muted)); }

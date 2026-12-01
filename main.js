@@ -1,5 +1,4 @@
 const root = document.documentElement;
-const header = document.querySelector('.site-header');
 const themeToggle = document.querySelector('[data-theme-toggle]');
 const menuToggle = document.querySelector('[data-menu-toggle]');
 const menu = document.getElementById('mobile-menu');
@@ -65,7 +64,6 @@ const tocSubLinks = [...document.querySelectorAll('[data-sub-link]')];
 const tocGroups = [...document.querySelectorAll('.toc-group')];
 
 let ticking = false;
-let lastScrollY = window.scrollY;
 let manualNavigationUntil = 0;
 
 function clearMainActive() {
@@ -88,12 +86,13 @@ function setActiveMain(id) {
   if (group) group.classList.remove('collapsed');
 }
 
-function setActiveSub(id) {
+function setActiveSub(ids) {
+  const idList = Array.isArray(ids) ? ids : (ids ? [ids] : []);
   tocSubLinks.forEach(link => link.classList.remove('active'));
-  if (!id) return;
+  if (!idList.length) return;
 
   tocSubLinks
-    .filter(link => link.dataset.subLink === id)
+    .filter(link => idList.includes(link.dataset.subLink))
     .forEach(link => link.classList.add('active'));
 }
 
@@ -117,21 +116,27 @@ function getMainAtScroll() {
 }
 
 function getSubAtScroll(activeMain) {
-  if (activeMain !== 'projekte') return null;
+  if (activeMain !== 'projekte') return [];
 
   const relevant = subSections.filter(
     section => section.dataset.parentSection === activeMain
   );
 
   const offset = Math.max(window.innerHeight * 0.28, 90);
-  let current = null;
+  let currentTop = null;
 
   for (const section of relevant) {
     const top = section.getBoundingClientRect().top;
-    if (top <= offset) current = section.dataset.subSection;
+    if (top <= offset) currentTop = top;
   }
 
-  return current;
+  if (currentTop === null) return [];
+
+  // Im 2-spaltigen Grid stehen zwei Projektkarten auf gleicher Hoehe (eine "Reihe") -
+  // beide gelten als aktuell sichtbar, nicht nur die zuletzt im DOM stehende Karte.
+  return relevant
+    .filter(section => Math.abs(section.getBoundingClientRect().top - currentTop) < 2)
+    .map(section => section.dataset.subSection);
 }
 
 function updateNavigation() {
@@ -140,25 +145,6 @@ function updateNavigation() {
   const activeMain = getMainAtScroll();
   setActiveMain(activeMain);
   setActiveSub(getSubAtScroll(activeMain));
-}
-
-function headerHideAllowed() {
-  // Zwischen 820px und 1119px gibt es zwar die Desktop-Nav, aber noch keine TOC-Sidebar (ab 1120px).
-  // In diesem Bereich ist die Desktop-Nav die einzige Wegfindung, daher bleibt der Header dort sichtbar.
-  const width = window.innerWidth;
-  return width < 820 || width >= 1120;
-}
-
-function updateHeaderVisibility() {
-  const currentY = window.scrollY;
-  const delta = currentY - lastScrollY;
-  const scrollingDown = delta > 8;
-  const scrollingUp = delta < -6;
-
-  if (headerHideAllowed() && currentY > 120 && scrollingDown) header.classList.add('header-hidden');
-  else if (scrollingUp || currentY < 40 || !headerHideAllowed()) header.classList.remove('header-hidden');
-
-  lastScrollY = currentY;
 }
 
 function updateBackToTopVisibility() {
@@ -170,7 +156,6 @@ function onScroll() {
   if (!ticking) {
     window.requestAnimationFrame(() => {
       updateNavigation();
-      updateHeaderVisibility();
       updateBackToTopVisibility();
       ticking = false;
     });
@@ -203,7 +188,6 @@ tocSubLinks.forEach(link => {
 });
 
 updateNavigation();
-updateHeaderVisibility();
 updateBackToTopVisibility();
 
 window.addEventListener('scroll', onScroll, { passive: true });
@@ -232,5 +216,10 @@ document.querySelectorAll('.show-email').forEach(button => {
     button.addEventListener('click', function (e) {
         e.preventDefault();
         revealEmailEverywhere();
+        // Der Button verschwindet direkt nach dem Klick - der Fokus soll dabei nicht verloren gehen,
+        // sondern auf den nun sichtbaren E-Mail-Link im selben Bereich springen.
+        const container = button.closest('.contact-actions, .footer-links');
+        const link = container ? container.querySelector('.email-link') : null;
+        if (link) link.focus();
     });
 });
