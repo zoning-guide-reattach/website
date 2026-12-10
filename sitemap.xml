@@ -2,8 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://its-ditz.de/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://its-ditz.de/it-infrastruktur-zielarchitektur/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://its-ditz.de/virtualisierung-vmware-hyper-v/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://its-ditz.de/monitoring-backup-security/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://its-ditz.de/microsoft-365-intune-entra-id/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://its-ditz.de/projektbegleitung/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://its-ditz.de/projekte/citrix-monitoring-steuerberatung/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://its-ditz.de/projekte/rechenzentrum-erneuerung-agentur/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://its-ditz.de/projekte/exchange-online-m365-hybrid-pr-agentur/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://its-ditz.de/projekte/hardware-refresh-exchange-online/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
 </urlset>

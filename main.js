@@ -140,6 +140,8 @@ function getSubAtScroll(activeMain) {
 }
 
 function updateNavigation() {
+  // Unterseiten haben keine Abschnitts-Navigation - dort bleibt die Seitenleiste unverändert.
+  if (!mainSections.length) return;
   if (Date.now() < manualNavigationUntil) return;
 
   const activeMain = getMainAtScroll();
@@ -192,34 +194,3 @@ updateBackToTopVisibility();
 
 window.addEventListener('scroll', onScroll, { passive: true });
 window.addEventListener('resize', onScroll);
-
-// E-Mail Kontakt: ein gemeinsamer Reveal-Zustand für die ganze Seite.
-// Ein Klick auf einen der Buttons (Kontaktbereich oder Footer) blendet die E-Mail an allen Stellen gleichzeitig ein,
-// statt dass jeder Button einen eigenen, unabhängigen Zustand hätte.
-const ENCODED_CONTACT_EMAIL = "a29udGFrdEBpdHMtZGl0ei5kZQ==";
-
-function revealEmailEverywhere() {
-    const email = atob(ENCODED_CONTACT_EMAIL);
-
-    document.querySelectorAll('.show-email').forEach(button => {
-        button.style.display = "none";
-    });
-
-    document.querySelectorAll('.email-link').forEach(link => {
-        link.href = "mailto:" + email;
-        link.textContent = email;
-        link.style.display = "inline";
-    });
-}
-
-document.querySelectorAll('.show-email').forEach(button => {
-    button.addEventListener('click', function (e) {
-        e.preventDefault();
-        revealEmailEverywhere();
-        // Der Button verschwindet direkt nach dem Klick - der Fokus soll dabei nicht verloren gehen,
-        // sondern auf den nun sichtbaren E-Mail-Link im selben Bereich springen.
-        const container = button.closest('.contact-actions, .footer-links');
-        const link = container ? container.querySelector('.email-link') : null;
-        if (link) link.focus();
-    });
-});

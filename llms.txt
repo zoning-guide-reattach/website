@@ -5,7 +5,7 @@
 ## Leistungen
 
 - Infrastruktur & Zielarchitektur: Rechenzentrumsinfrastrukturen, Hybrid-Umgebungen, Active Directory, Entra ID, Exchange-Hybrid
-- Virtualisierung & Plattformbetrieb: VMware vSphere, XenServer, Hyper-V, Terminalserver, Citrix Virtual Apps and Desktops
+- Virtualisierung & Plattformbetrieb: VMware vSphere, XenServer, Hyper-V, Terminalserver (Microsoft RDS)
 - Betriebssicherheit: Firewall & Remote Access, AntiVirus/EDR, Monitoring (PRTG, ControlUp), Backup & Recovery nach SLAs (RPO/RTO)
 - Device Management & Microsoft Hybrid Workplace: Microsoft Intune, Zero Trust, Compliance-Richtlinien
 - Projektbegleitung & Betrieb: Analyse und Sizing, Architektur, Rollout, Übergabe an 1st/2nd Level, Begleitung im Betrieb
@@ -18,6 +18,26 @@ Mittelständische Unternehmen, u. a. aus Steuerberatung, Beratung und Kommunikat
 
 - Fachinformatiker Systemintegration (IHK), über 15 Jahre IT-Berufserfahrung, über 8 Jahre als selbständiger IT-Dienstleister
 - Arbeitssprachen: Deutsch und Englisch
+
+## Leistungsseiten
+
+- [Infrastruktur & Zielarchitektur](https://its-ditz.de/it-infrastruktur-zielarchitektur/): Zielbild, Sizing und Modernisierung gewachsener IT
+- [Virtualisierung & Plattformbetrieb](https://its-ditz.de/virtualisierung-vmware-hyper-v/): VMware vSphere, Hyper-V, XenServer und Terminalserver
+- [Monitoring, Backup & Security](https://its-ditz.de/monitoring-backup-security/): PRTG, ControlUp, Veeam, Firewall und EDR
+- [Microsoft 365, Entra ID & Intune](https://its-ditz.de/microsoft-365-intune-entra-id/): Exchange Online, Entra ID hybrid, Teams und Intune
+- [Projektbegleitung & Betrieb](https://its-ditz.de/projektbegleitung/): Von Analyse und Sizing bis zur Übergabe in den Betrieb
+
+## Projektberichte
+
+- [Citrix Farm & Servicemonitoring](https://its-ditz.de/projekte/citrix-monitoring-steuerberatung/): Steuerberatung · ca. 1.500 Nutzer · über 500 überwachte Services
+- [Erneuerung RZ & Security](https://its-ditz.de/projekte/rechenzentrum-erneuerung-agentur/): Kommunikationsagentur · Analyse, Sizing, Segmentierung, Firewall
+- [M365 & Entra ID hybrid](https://its-ditz.de/projekte/exchange-online-m365-hybrid-pr-agentur/): PR-Agentur · Exchange Online, Teams, SharePoint, Intune
+- [Hardware Refresh & EXO](https://its-ditz.de/projekte/hardware-refresh-exchange-online/): Versicherungsagentur · Dell-Hardware, Active Directory, Exchange Online
+
+## Kontakt
+
+- E-Mail: kontakt@its-ditz.de
+- [Impressum](https://its-ditz.de/impressum.html)
 
 ## Links
 
