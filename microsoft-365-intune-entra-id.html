@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Microsoft 365, Entra ID &amp; Intune | IT-Service Christian Ditz</title>
+  <meta name="description" content="Exchange-Online-Migration, Entra ID hybrid, Teams &amp; SharePoint und Endpoint-Management mit Microsoft Intune – IT-Freelancer im Raum Nürnberg und remote." />
+  <link rel="canonical" href="https://its-ditz.de/microsoft-365-intune-entra-id.html" />
+<link rel="stylesheet" href="./styles.css?v=1.3">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#ebe7df">
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="IT-Service Christian Ditz" />
+<meta property="og:title" content="Microsoft 365, Entra ID &amp; Intune | IT-Service Christian Ditz" />
+<meta property="og:description" content="Exchange-Online-Migration, Entra ID hybrid, Teams &amp; SharePoint und Endpoint-Management mit Microsoft Intune – IT-Freelancer im Raum Nürnberg und remote." />
+<meta property="og:url" content="https://its-ditz.de/microsoft-365-intune-entra-id.html" />
+<meta property="og:image" content="https://its-ditz.de/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:locale" content="de_DE" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Microsoft 365, Entra ID &amp; Intune | IT-Service Christian Ditz" />
+<meta name="twitter:description" content="Exchange-Online-Migration, Entra ID hybrid, Teams &amp; SharePoint und Endpoint-Management mit Microsoft Intune – IT-Freelancer im Raum Nürnberg und remote." />
+<meta name="twitter:image" content="https://its-ditz.de/og-image.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://its-ditz.de/microsoft-365-intune-entra-id.html",
+      "url": "https://its-ditz.de/microsoft-365-intune-entra-id.html",
+      "name": "Microsoft 365, Entra ID & Intune | IT-Service Christian Ditz",
+      "description": "Exchange-Online-Migration, Entra ID hybrid, Teams & SharePoint und Endpoint-Management mit Microsoft Intune – IT-Freelancer im Raum Nürnberg und remote.",
+      "inLanguage": "de",
+      "isPartOf": {
+        "@id": "https://its-ditz.de/#website"
+      },
+      "about": {
+        "@id": "https://its-ditz.de/microsoft-365-intune-entra-id.html#service"
+      },
+      "breadcrumb": {
+        "@id": "https://its-ditz.de/microsoft-365-intune-entra-id.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://its-ditz.de/microsoft-365-intune-entra-id.html#service",
+      "name": "Device Management & Microsoft Hybrid Workplace",
+      "serviceType": "Microsoft-365-Migration und Endpoint-Management",
+      "description": "Exchange-Online-Migration, Entra ID hybrid, Teams & SharePoint und Endpoint-Management mit Microsoft Intune – IT-Freelancer im Raum Nürnberg und remote.",
+      "url": "https://its-ditz.de/microsoft-365-intune-entra-id.html",
+      "provider": {
+        "@id": "https://its-ditz.de/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Metropolregion Nürnberg"
+        },
+        {
+          "@type": "Country",
+          "name": "Deutschland"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Mittelständische Unternehmen (B2B)"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://its-ditz.de/microsoft-365-intune-entra-id.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Startseite",
+          "item": "https://its-ditz.de/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Leistungen",
+          "item": "https://its-ditz.de/#leistungen"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Microsoft 365, Entra ID & Intune",
+          "item": "https://its-ditz.de/microsoft-365-intune-entra-id.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://its-ditz.de/microsoft-365-intune-entra-id.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Exchange Hybrid oder Cutover – was ist besser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein Exchange-Hybrid-Szenario erlaubt eine schrittweise Migration mit parallelem Betrieb und eignet sich für größere oder komplexere Umgebungen. Ein Cutover verschiebt alle Postfächer in einem Schritt und ist in kleineren Umgebungen oft der schnellere Weg."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Muss das lokale Active Directory für Microsoft 365 abgeschafft werden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Mit Entra ID hybrid bleibt das lokale Active Directory bestehen und wird mit der Cloud synchronisiert. Ob und wann ein vollständiger Wechsel in die Cloud sinnvoll ist, lässt sich später entscheiden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funktioniert Intune auch mit hybrid eingebundenen Geräten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Geräte, die sowohl mit dem lokalen Active Directory als auch mit Entra ID verbunden sind (Hybrid Join), lassen sich ebenfalls mit Intune verwalten."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="IT-Service Christian Ditz Startseite">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 7a6 6 0 1 0 0 12"></path>
+            <path d="M19 13v12h3a6 6 0 0 0 0-12h-3z"></path>
+          </svg>
+        </span>
+        <span class="brand-copy"><small><span class="nowrap">IT-Service</span></small><strong>Christian Ditz</strong></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Hauptnavigation">
+        <a href="./">Home</a>
+        <a href="./#leistungen" class="active">Leistungen</a>
+        <a href="./#projekte">Projekte</a>
+        <a href="./#ueber-mich">Über mich</a>
+        <a href="./#faq">FAQ</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Farbschema wechseln"></button>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Menü öffnen">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="menu-panel" id="mobile-menu" aria-label="Mobiles Menü">
+        <a href="./">Home</a>
+        <a href="./#leistungen" class="active">Leistungen</a>
+        <a href="./#projekte">Projekte</a>
+        <a href="./#ueber-mich">Über mich</a>
+        <a href="./#faq">FAQ</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </div>
+  </header>
+
+
+<main id="content" class="container page-shell">
+    <aside class="toc" aria-label="Seitennavigation">
+      <nav class="toc-nav">
+        <div class="toc-groups">
+          <div class="toc-group collapsed"><a href="./" class="toc-group-title">Home</a></div>
+          <div class="toc-group">
+            <a href="./#leistungen" class="toc-group-title">Leistungen</a>
+            <ul class="toc-sublist">
+              <li><a href="./it-infrastruktur-zielarchitektur.html">Infrastruktur &amp; Zielarchitektur</a></li>
+<li><a href="./virtualisierung-vmware-hyper-v.html">Virtualisierung &amp; Plattformbetrieb</a></li>
+<li><a href="./monitoring-backup-security.html">Monitoring, Backup &amp; Security</a></li>
+<li><a href="./microsoft-365-intune-entra-id.html" class="active" aria-current="page">Microsoft&nbsp;365, Entra&nbsp;ID &amp; Intune</a></li>
+<li><a href="./projektbegleitung.html">Projektbegleitung &amp; Betrieb</a></li>
+            </ul>
+          </div>
+          <div class="toc-group collapsed">
+            <a href="./#projekte" class="toc-group-title">Projekte</a>
+            <ul class="toc-sublist">
+              <li><a href="./projekt-citrix-monitoring-steuerberatung.html">Citrix-Farm &amp; Servicemonitoring</a></li>
+<li><a href="./projekt-rechenzentrum-erneuerung-agentur.html">Erneuerung RZ &amp; Security</a></li>
+<li><a href="./projekt-exchange-online-m365-hybrid-pr-agentur.html">M365 &amp; Entra&nbsp;ID hybrid</a></li>
+<li><a href="./projekt-hardware-refresh-exchange-online.html">Hardware-Refresh &amp; EXO</a></li>
+            </ul>
+          </div>
+          <div class="toc-group collapsed"><a href="#kontakt" class="toc-group-title">Kontakt</a></div>
+        </div>
+      </nav>
+    </aside>
+
+    <div class="main-column">
+
+      <section class="hero page-hero" id="top">
+        <nav class="breadcrumb" aria-label="Brotkrumen"><ol><li><a href="./">Startseite</a></li><li><a href="./#leistungen">Leistungen</a></li><li aria-current="page">Microsoft&nbsp;365, Entra&nbsp;ID &amp; Intune</li></ol></nav>
+        <span class="kicker">Leistung</span>
+        <h1>Microsoft&nbsp;365, Exchange&nbsp;Online, Entra&nbsp;ID und Intune</h1>
+        <p class="lead">Ich begleite mittelständische Unternehmen auf dem Weg in Microsoft&nbsp;365&nbsp;– von der hybriden Identität über die Exchange-Migration bis zur Verwaltung der Endgeräte mit Intune. Bestehende <span class="nowrap">On-Premises</span>-Strukturen werden dabei sauber eingebunden.</p>
+        <div class="hero-actions"><a class="btn btn-secondary" href="#kontakt">Projekt anfragen</a></div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-block">
+          <span class="kicker">Identität</span>
+          <h2>Entra&nbsp;ID hybrid: ein Konto für lokal und Cloud</h2>
+          <p>In vielen Unternehmen bleibt das lokale Active Directory vorerst bestehen. Mit einer hybriden Identität über Microsoft Entra&nbsp;ID (ehemals Azure&nbsp;AD) melden sich Nutzer mit denselben Zugangsdaten lokal und in Microsoft&nbsp;365 an. Ich plane Synchronisation, Domänen und Berechtigungen so, dass beide Welten konsistent bleiben.</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-block">
+          <span class="kicker">Exchange</span>
+          <h2>Migration von Exchange zu Exchange&nbsp;Online</h2>
+          <p>Für den Umzug von Exchange <span class="nowrap">On-Premises</span> zu Exchange&nbsp;Online gibt es mehrere Wege. In einem Exchange-Hybrid-Szenario laufen lokale und Cloud-Postfächer eine Zeit lang parallel und werden schrittweise verschoben. In kleineren Umgebungen kann ein Cutover&nbsp;– der Umzug aller Postfächer in einem Schritt&nbsp;– der schnellere Weg sein. Welche Variante passt, hängt von Größe, Abhängigkeiten und Zeitplan ab.</p>
+          <ul class="focus-list">
+            <li>Upgrade-Migration bestehender Exchange-Server als Vorbereitung</li>
+            <li>Exchange-Hybrid-Konfiguration und Postfachmigration</li>
+            <li>Cutover zu Exchange&nbsp;Online</li>
+            <li>Migration bestehender Fileservices</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-block">
+          <span class="kicker">Zusammenarbeit</span>
+          <h2>Teams und SharePoint einführen</h2>
+          <p>Technik allein reicht nicht. Zur Bereitstellung von Teams und SharePoint gehört ein gezieltes Onboarding der Belegschaft, damit die neuen Werkzeuge im Arbeitsalltag auch genutzt werden.</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-block">
+          <span class="kicker">Endgeräte</span>
+          <h2>Endpoint-Management mit Microsoft&nbsp;Intune</h2>
+          <ul class="focus-list">
+            <li>Hybrid Join der Endgeräte und Einbindung in Intune</li>
+            <li>Verteilung und Verwaltung von Softwareinstallationen</li>
+            <li>Compliance- und Zero-Trust-Richtlinien</li>
+            <li>Endpoint-Schutz mit Microsoft&nbsp;Defender</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-block">
+          <span class="kicker">Technologien</span>
+          <h2>Eingesetzte Technologien</h2>
+          <div class="stack"><span class="tag">Microsoft&nbsp;365</span><span class="tag">Exchange&nbsp;Online</span><span class="tag">Exchange Server</span><span class="tag">Entra&nbsp;ID</span><span class="tag">Active Directory</span><span class="tag">Intune</span><span class="tag">Microsoft&nbsp;Defender</span><span class="tag">Teams</span><span class="tag">SharePoint</span><span class="tag">PowerShell</span></div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-block">
+          <span class="kicker">Aus der Praxis</span>
+          <h2>Projekte zu diesem Thema</h2>
+          <div class="link-cards"><a class="link-card" href="./projekt-exchange-online-m365-hybrid-pr-agentur.html"><strong>M365 &amp; Entra&nbsp;ID hybrid</strong><span><span class="nowrap">PR-Agentur</span> · Exchange&nbsp;Online, Teams, SharePoint, Intune</span></a><a class="link-card" href="./projekt-hardware-refresh-exchange-online.html"><strong>Hardware-Refresh &amp; EXO</strong><span>Versicherungsagentur · Dell-Hardware, Active Directory, Exchange&nbsp;Online</span></a></div>
+        </div>
+      </section>
+
+      <section class="content-section" id="faq">
+        <div class="section-block">
+          <span class="kicker">FAQ</span>
+          <h2>Häufige Fragen zu Microsoft&nbsp;365, Entra&nbsp;ID &amp; Intune</h2>
+          <div class="faq-acc">
+            <details name="faq" open>
+              <summary><h3>Exchange Hybrid oder Cutover&nbsp;– was ist besser?</h3></summary>
+              <p>Ein Exchange-Hybrid-Szenario erlaubt eine schrittweise Migration mit parallelem Betrieb und eignet sich für größere oder komplexere Umgebungen. Ein Cutover verschiebt alle Postfächer in einem Schritt und ist in kleineren Umgebungen oft der schnellere Weg.</p>
+            </details>
+            <details name="faq">
+              <summary><h3>Muss das lokale Active Directory für Microsoft&nbsp;365 abgeschafft werden?</h3></summary>
+              <p>Nein. Mit Entra&nbsp;ID hybrid bleibt das lokale Active Directory bestehen und wird mit der Cloud synchronisiert. Ob und wann ein vollständiger Wechsel in die Cloud sinnvoll ist, lässt sich später entscheiden.</p>
+            </details>
+            <details name="faq">
+              <summary><h3>Funktioniert Intune auch mit hybrid eingebundenen Geräten?</h3></summary>
+              <p>Ja. Geräte, die sowohl mit dem lokalen Active Directory als auch mit Entra&nbsp;ID verbunden sind (Hybrid Join), lassen sich ebenfalls mit Intune verwalten.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-block">
+          <span class="kicker">Leistungen</span>
+          <h2>Weitere Leistungen</h2>
+          <div class="link-cards"><a class="link-card" href="./it-infrastruktur-zielarchitektur.html"><strong>Infrastruktur &amp; Zielarchitektur</strong><span>Zielbild, Sizing und Modernisierung gewachsener IT</span></a><a class="link-card" href="./virtualisierung-vmware-hyper-v.html"><strong>Virtualisierung &amp; Plattformbetrieb</strong><span>VMware&nbsp;vSphere, <span class="nowrap">Hyper-V</span>, XenServer und Terminalserver</span></a><a class="link-card" href="./monitoring-backup-security.html"><strong>Monitoring, Backup &amp; Security</strong><span>PRTG, ControlUp, Veeam, Firewall und EDR</span></a><a class="link-card" href="./projektbegleitung.html"><strong>Projektbegleitung &amp; Betrieb</strong><span>Von Analyse und Sizing bis zur Übergabe in den Betrieb</span></a></div>
+        </div>
+      </section>
+
+      <section class="content-section" id="kontakt">
+        <div class="section-block">
+          <span class="kicker">Kontakt</span>
+          <h2>Sie planen den Umstieg auf Microsoft&nbsp;365 oder Exchange&nbsp;Online?</h2>
+          <div class="contact-box">
+            <p>Lassen Sie uns unverbindlich über Ihre aktuelle Umgebung, Nutzerzahl und den passenden Migrationsweg sprechen.</p>
+            <p class="contact-location">Sitz in Schwarzenbruck in der Metropolregion Nürnberg&nbsp;– Projekte vor Ort in der Region und bundesweit remote, ausschließlich für Unternehmen (B2B).</p>
+            <div class="contact-actions">
+              <a class="btn btn-secondary" href="mailto:kontakt@its-ditz.de">kontakt@its-ditz.de</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+
+  <a href="#top" id="back-to-top" aria-label="Nach oben scrollen">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"></path><path d="M5 12l7-7 7 7"></path></svg>
+  </a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>©2026 | <span class="nowrap">IT-Service</span> Christian Ditz | Alle Rechte vorbehalten.</p>
+      <div class="footer-links">
+        <a href="./impressum.html">Impressum</a>
+        <a href="./datenschutz.html">Datenschutz</a>
+        <a href="mailto:kontakt@its-ditz.de">kontakt@its-ditz.de</a>
+        <a href="https://www.linkedin.com/in/christianditz" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" style="display:inline-flex;align-items:center;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="margin-right:0.4rem;">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+          </svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./main.js?v=1.3" defer></script>
+</body>
+</html>
