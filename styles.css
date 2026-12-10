@@ -309,3 +309,13 @@ p, li, .lead, .hero-subline { text-wrap: pretty; }
 }
 @media (max-width: 400px) { .hero-stat { padding: var(--space-3); } }
 @media (max-width: 340px) { .header-inner:has(.back-link) .brand-copy small { display: none; } .back-link { font-size: var(--text-xs); } }
+
+/* Projektberichte: Vorher/Nachher */
+.compare { display: grid; grid-template-columns: minmax(0,1fr); gap: var(--space-4); }
+.compare-card { padding: var(--space-5); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
+.compare-card h3 { font-size: var(--text-lg); }
+.compare-card .focus-list { margin-top: var(--space-2); }
+.compare-card:not(.compare-after) .focus-list li::before { background: var(--color-text-faint); }
+.compare-after { border-color: var(--color-primary); }
+.compare-after h3 { color: var(--color-primary); }
+@media (min-width: 820px) { .compare { grid-template-columns: repeat(2, minmax(0,1fr)); } }
