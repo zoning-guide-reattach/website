@@ -6,9 +6,9 @@
 
 - Infrastruktur & Zielarchitektur: Rechenzentrumsinfrastrukturen, Hybrid-Umgebungen, Active Directory, Entra ID, Exchange-Hybrid
 - Virtualisierung & Plattformbetrieb: VMware vSphere, XenServer, Hyper-V, Terminalserver (Microsoft RDS)
-- Betriebssicherheit: Firewall & Remote Access, AntiVirus/EDR, Monitoring (PRTG, ControlUp), Backup & Recovery nach SLAs (RPO/RTO)
+- Betriebssicherheit: Firewall & Remote Access, Antivirus/EDR, Monitoring (PRTG, ControlUp), Backup & Recovery nach SLAs (RPO/RTO)
 - Device Management & Microsoft Hybrid Workplace: Microsoft Intune, Zero Trust, Compliance-Richtlinien
-- Projektbegleitung & Betrieb: Analyse und Sizing, Architektur, Rollout, Übergabe an 1st/2nd Level, Begleitung im Betrieb
+- Projektbegleitung & Betrieb: Analyse und Sizing, Architektur, Rollout, Übergabe an 1st- und 2nd-Level-Support, Begleitung im Betrieb
 
 ## Zielgruppe
 
@@ -16,7 +16,7 @@ Mittelständische Unternehmen, u. a. aus Steuerberatung, Beratung und Kommunikat
 
 ## Profil
 
-- Fachinformatiker Systemintegration (IHK), über 15 Jahre IT-Berufserfahrung, über 8 Jahre als selbständiger IT-Dienstleister
+- Fachinformatiker für Systemintegration (IHK), über 15 Jahre IT-Berufserfahrung, über 8 Jahre als selbständiger IT-Dienstleister
 - Arbeitssprachen: Deutsch und Englisch
 
 ## Leistungsseiten
@@ -29,10 +29,10 @@ Mittelständische Unternehmen, u. a. aus Steuerberatung, Beratung und Kommunikat
 
 ## Projektberichte
 
-- [Citrix Farm & Servicemonitoring](https://its-ditz.de/projekte/citrix-monitoring-steuerberatung/): Steuerberatung · ca. 1.500 Nutzer · über 500 überwachte Services
+- [Citrix-Farm & Servicemonitoring](https://its-ditz.de/projekte/citrix-monitoring-steuerberatung/): Steuerberatung · ca. 1.500 Nutzer · über 500 überwachte Services
 - [Erneuerung RZ & Security](https://its-ditz.de/projekte/rechenzentrum-erneuerung-agentur/): Kommunikationsagentur · Analyse, Sizing, Segmentierung, Firewall
 - [M365 & Entra ID hybrid](https://its-ditz.de/projekte/exchange-online-m365-hybrid-pr-agentur/): PR-Agentur · Exchange Online, Teams, SharePoint, Intune
-- [Hardware Refresh & EXO](https://its-ditz.de/projekte/hardware-refresh-exchange-online/): Versicherungsagentur · Dell-Hardware, Active Directory, Exchange Online
+- [Hardware-Refresh & EXO](https://its-ditz.de/projekte/hardware-refresh-exchange-online/): Versicherungsagentur · Dell-Hardware, Active Directory, Exchange Online
 
 ## Kontakt
 

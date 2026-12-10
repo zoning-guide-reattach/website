@@ -66,7 +66,7 @@ a { text-decoration: none; color: inherit; }
 .skip-link:focus { left: 0; }
 img,svg { display: block; max-width: 100%; }
 button { font: inherit; color: inherit; }
-h1,h2,h3 { margin: 0; font-family: var(--font-display); line-height: 1.03; letter-spacing: -.04em; text-wrap: balance; overflow-wrap: break-word; -webkit-hyphens: auto; -ms-hyphens: auto; hyphens: auto; }
+h1,h2,h3 { margin: 0; font-family: var(--font-display); line-height: 1.03; letter-spacing: -.04em; text-wrap: balance; overflow-wrap: break-word; -webkit-hyphens: manual; hyphens: manual; }
 h1 { font-size: var(--text-2xl); }
 h2 { font-size: var(--text-xl); }
 h3 { font-size: clamp(1.2rem, 1.02rem + .35vw, 1.42rem); }
@@ -124,7 +124,7 @@ h3 { font-size: clamp(1.2rem, 1.02rem + .35vw, 1.42rem); }
 .hero-stats { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: var(--space-3); margin-top: var(--space-5); }
 .hero-stat { padding: var(--space-4); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); }
 .hero-stat strong { display: block; font-size: clamp(1.65rem, 1.25rem + .9vw, 2.15rem); font-family: var(--font-display); color: var(--color-primary); }
-.hero-stat span { display: block; margin-top: var(--space-1); font-size: var(--text-xs); line-height: 1.5; color: var(--color-text-muted); }
+.hero-stat > span { display: block; margin-top: var(--space-1); font-size: var(--text-xs); line-height: 1.5; color: var(--color-text-muted); }
 .content-section { padding: var(--space-12) 0; border-top: 1px solid var(--color-divider); }
 .section-block { display: grid; gap: var(--space-5); }
 .section-block p { margin: 0; color: var(--color-text-muted); max-width: 60ch; }
@@ -289,9 +289,23 @@ h3 { font-size: clamp(1.2rem, 1.02rem + .35vw, 1.42rem); }
 .link-card { display: grid; gap: var(--space-1); padding: var(--space-4) var(--space-5); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); transition: border-color .18s ease; }
 .link-card:hover { border-color: var(--color-primary); }
 .link-card strong { color: var(--color-text); }
-.link-card span { font-size: var(--text-sm); color: var(--color-text-muted); }
+.link-card > span { font-size: var(--text-sm); color: var(--color-text-muted); }
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--space-3); }
 .fact { padding: var(--space-4); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); }
 .fact strong { display: block; font-family: var(--font-display); font-size: clamp(1.4rem, 1.1rem + .8vw, 1.9rem); color: var(--color-primary); }
-.fact span { display: block; margin-top: var(--space-1); font-size: var(--text-xs); line-height: 1.5; color: var(--color-text-muted); }
+.fact > span { display: block; margin-top: var(--space-1); font-size: var(--text-xs); line-height: 1.5; color: var(--color-text-muted); }
 @media (min-width: 820px) { .link-cards { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+
+/* Typografie: keine automatische Silbentrennung (trennte englische Begriffe falsch, z. B. "Reco-very"),
+   Umbrüche nur an Leerzeichen bzw. an gezielt gesetzten weichen Trennstellen (&shy;) */
+p, li, .lead, .hero-subline { text-wrap: pretty; }
+.nowrap { white-space: nowrap; }
+.brand-copy strong { white-space: nowrap; }
+@media (max-width: 480px) {
+  /* Markenname zweizeilig statt "Christian / Ditz" umzubrechen */
+  .brand-copy { flex-direction: column; align-items: flex-start; gap: 0; }
+  .brand-copy small { border-right: 0; padding-right: 0; line-height: 1.2; }
+  .brand-copy strong { line-height: 1.2; }
+}
+@media (max-width: 400px) { .hero-stat { padding: var(--space-3); } }
+@media (max-width: 340px) { .header-inner:has(.back-link) .brand-copy small { display: none; } .back-link { font-size: var(--text-xs); } }
