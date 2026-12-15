@@ -1,8 +1,8 @@
 # IT-Service Christian Ditz
 
-> IT-Freelancer für mittelständische Unternehmen (ausschließlich B2B). Konzeption, Migration und Betrieb moderner IT-Infrastruktur: Rechenzentrum, Virtualisierung, Microsoft 365 & Entra ID hybrid, Intune, Monitoring sowie Backup & Recovery. Sitz in Schwarzenbruck in der Metropolregion Nürnberg – Projekte vor Ort in der Region und bundesweit remote.
+> IT-Service aus Schwarzenbruck. Schwerpunkt ist das Projektgeschäft für mittelständische Unternehmen (ausschließlich B2B): Konzeption, Migration und Betrieb moderner IT-Infrastruktur – Microsoft 365 & Entra ID hybrid, Intune, Server und Netzwerk, Virtualisierung, Monitoring sowie Backup & Recovery, auch bundesweit remote. Zusätzlich laufende IT-Betreuung mit festem Ansprechpartner für kleine und mittlere Unternehmen (KMU) im Gemeindegebiet Schwarzenbruck und den umliegenden Orten, Vor-Ort-Termine bis etwa Neumarkt i. d. OPf. und Nürnberg.
 
-## Leistungen
+## Leistungen (Projektgeschäft für den Mittelstand)
 
 - Infrastruktur & Zielarchitektur: Rechenzentrumsinfrastrukturen, Hybrid-Umgebungen, Active Directory, Entra ID, Exchange-Hybrid
 - Virtualisierung & Plattformbetrieb: VMware vSphere, XenServer, Hyper-V, Terminalserver (Microsoft RDS)
@@ -10,9 +10,16 @@
 - Device Management & Microsoft Hybrid Workplace: Microsoft Intune, Zero Trust, Compliance-Richtlinien
 - Projektbegleitung & Betrieb: Analyse und Sizing, Architektur, Rollout, Übergabe an 1st- und 2nd-Level-Support, Begleitung im Betrieb
 
+## Laufende IT-Betreuung (für KMU)
+
+- Support für Mitarbeiter über ein Ticketsystem (auch per E-Mail) und Fernwartung
+- Arbeitsplätze, Benutzer und Microsoft 365, Updates und Patchmanagement, Monitoring, Kontrolle der Datensicherungen, Server und Netzwerk
+- Individuelle Serviceverträge; Servicezeiten und Reaktionszeiten werden individuell vereinbart
+- Vor-Ort-Termine nach Vereinbarung; auf Wunsch Vertretungsregelung für Urlaub und Krankheit
+
 ## Zielgruppe
 
-Mittelständische Unternehmen, u. a. aus Steuerberatung, Beratung und Kommunikation, Zahlungsdienstleistung und Versicherung. Keine Privatkunden.
+Projektgeschäft: mittelständische Unternehmen, u. a. aus Steuerberatung, Beratung und Kommunikation, Zahlungsdienstleistung und Versicherung. Laufende IT-Betreuung: kleine und mittlere Unternehmen (KMU) in der Region, als vollständiger IT-Partner oder ergänzend zu einer vorhandenen IT (Fallback, Lastausgleich, zusätzliches Fachwissen). Keine Privatkunden.
 
 ## Profil
 
@@ -21,6 +28,8 @@ Mittelständische Unternehmen, u. a. aus Steuerberatung, Beratung und Kommunikat
 
 ## Leistungsseiten
 
+- [IT-Betreuung für Unternehmen](https://its-ditz.de/it-betreuung-unternehmen.html): Laufender Support, Wartung, Microsoft 365, Backup-Kontrolle, individueller Servicevertrag
+- [Einsatzgebiet & Region](https://its-ditz.de/it-service-region-nuernberg.html): Schwarzenbruck, Feucht, Burgthann, Altdorf, Wendelstein, Neumarkt i. d. OPf., Nürnberg
 - [Infrastruktur & Zielarchitektur](https://its-ditz.de/it-infrastruktur-zielarchitektur.html): Zielbild, Sizing und Modernisierung gewachsener IT
 - [Virtualisierung & Plattformbetrieb](https://its-ditz.de/virtualisierung-vmware-hyper-v.html): VMware vSphere, Hyper-V, XenServer und Terminalserver
 - [Monitoring, Backup & Security](https://its-ditz.de/monitoring-backup-security.html): PRTG, ControlUp, Veeam, Firewall und EDR
@@ -41,5 +50,5 @@ Mittelständische Unternehmen, u. a. aus Steuerberatung, Beratung und Kommunikat
 
 ## Links
 
-- [Website](https://its-ditz.de/): Leistungen, ausgewählte Projekte, FAQ und Kontakt
+- [Website](https://its-ditz.de/): IT-Betreuung, Leistungen, ausgewählte Projekte, FAQ und Kontakt
 - [LinkedIn](https://www.linkedin.com/in/christianditz)

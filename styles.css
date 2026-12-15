@@ -319,3 +319,11 @@ p, li, .lead, .hero-subline { text-wrap: pretty; }
 .compare-after { border-color: var(--color-primary); }
 .compare-after h3 { color: var(--color-primary); }
 @media (min-width: 820px) { .compare { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+.section-block .contact-box p.contact-hint { margin-top: var(--space-4); font-size: var(--text-sm); color: var(--color-text-faint, var(--color-text-muted)); }
+.desktop-nav a { white-space: nowrap; }
+@media (min-width: 820px) and (max-width: 1099px) { .desktop-nav { gap: var(--space-3); } }
+@media (min-width: 820px) and (max-width: 899px) {
+  .desktop-nav { display: none; }
+  .menu-toggle { display: grid !important; }
+  .menu-panel.open { display: grid !important; }
+}
