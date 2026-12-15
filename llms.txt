@@ -1,6 +1,6 @@
 # IT-Service Christian Ditz
 
-> IT-Service aus Schwarzenbruck. Schwerpunkt ist das Projektgeschäft für mittelständische Unternehmen (ausschließlich B2B): Konzeption, Migration und Betrieb moderner IT-Infrastruktur – Microsoft 365 & Entra ID hybrid, Intune, Server und Netzwerk, Virtualisierung, Monitoring sowie Backup & Recovery, auch bundesweit remote. Zusätzlich laufende IT-Betreuung mit festem Ansprechpartner für kleine und mittlere Unternehmen (KMU) im Gemeindegebiet Schwarzenbruck und den umliegenden Orten, Vor-Ort-Termine bis etwa Neumarkt i. d. OPf. und Nürnberg.
+> IT-Service aus Schwarzenbruck. Schwerpunkt ist das Projektgeschäft für mittelständische Unternehmen (ausschließlich B2B): Konzeption, Migration und Betrieb moderner IT-Infrastruktur – Microsoft 365 & Entra ID hybrid, Intune, Server und Netzwerk, Virtualisierung, Monitoring sowie Backup & Recovery, auch bundesweit remote. Zusätzlich laufende IT-Betreuung mit festem Ansprechpartner für kleine und mittlere Unternehmen (KMU) im Gemeindegebiet Schwarzenbruck und den umliegenden Orten, Vor Ort im Raum Nürnberg.
 
 ## Leistungen (Projektgeschäft für den Mittelstand)
 
@@ -12,8 +12,8 @@
 
 ## Laufende IT-Betreuung (für KMU)
 
-- Support für Mitarbeiter über ein Ticketsystem (auch per E-Mail) und Fernwartung
-- Arbeitsplätze, Benutzer und Microsoft 365, Updates und Patchmanagement, Monitoring, Kontrolle der Datensicherungen, Server und Netzwerk
+- Betrieb und Administration von Servern und Netzwerk, Microsoft 365, Updates und Patchmanagement, Monitoring, Kontrolle der Datensicherungen
+- Support für Mitarbeiter über ein Ticketsystem (auch per E-Mail) und Fernwartung, Betreuung von Arbeitsplätzen und Benutzern
 - Individuelle Serviceverträge; Servicezeiten und Reaktionszeiten werden individuell vereinbart
 - Vor-Ort-Termine nach Vereinbarung; auf Wunsch Vertretungsregelung für Urlaub und Krankheit
 
